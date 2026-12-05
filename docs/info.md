@@ -21,17 +21,18 @@ You test it by running all possible inputs and checking if the
 outputs match the expected values. Refer to the truth table of an
 active-high logic 2-4 decoder below
 
-When E=1 -> D[3:0]=1
+When `E = 1`, `D[3:0] = 1111`.
+
 | E | A | B | D3 | D2 | D1 | D0 |
-|---|---|---|----|----|----|----|
-| 0 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 1 | 0 | 0 | 1 | 1 | 1 | 1 |
-| 0 | 0 | 1 | 1 | 1 | 0 | 1 |
-| 1 | 0 | 1 | 1 | 1 | 1 | 1 |
-| 0 | 1 | 0 | 1 | 0 | 1 | 1 |
-| 1 | 1 | 0 | 1 | 1 | 1 | 1 |
-| 0 | 1 | 1 | 0 | 1 | 1 | 1 |
-| 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+|---|------|---|----|----|----|----|
+| 0 | 0 | 0 | 1  | 1  | 1  | 0  |
+| 1 | 0 | 0 | 1  | 1  | 1  | 1  |
+| 0 | 0 | 1 | 1  | 1  | 0  | 1  |
+| 1 | 0 | 1 | 1  | 1  | 1  | 1  |
+| 0 | 1 | 0 | 1  | 0  | 1  | 1  |
+| 1 | 1 | 0 | 1  | 1  | 1  | 1  |
+| 0 | 1 | 1 | 0  | 1  | 1  | 1  |
+| 1 | 1 | 1 | 1  | 1  | 1  | 1  |
 
 ## External hardware
 List external hardware used in your project (e.g. PMOD, LED display, etc), if any
